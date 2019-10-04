@@ -1,0 +1,2 @@
+# CI/CD
+Die CD wird mithilfe von GithubActions durchgeführt. Darin wird mithilfe einer [Action](https://github.com/marketplace/actions/github-pages) ein Build-Step durchgeführt und anschließend das Ergebnis dieses Builds auf den `gh-pages`-Branch gepusht. Dieser kann dann mithilfe von [Github-Pages](https://pages.github.com/) auf unsere URL gemappt werden.
